@@ -9,6 +9,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
       scrub: true,
       markers: false,
     },
+    defaults:{ease:"power2.inOut"}
   });
 
   t1.to(
@@ -47,6 +48,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
       scrub: true,
       markers: true,
     },
+    defaults:{ease:"power2.inOut"}
   });
   t2.to(
     ".fanta-can",
