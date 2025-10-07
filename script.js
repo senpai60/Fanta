@@ -46,7 +46,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
       start: "0% 90%",
       end: "50% 50%",
       scrub: true,
-      markers: true,
+      markers: false,
     },
     defaults:{ease:"power2.inOut"}
   });
