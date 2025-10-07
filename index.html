@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fanta redesign</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="./src/output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="main">
+      <nav
+        class="w-full py-5 px-20 fixed z-[999] poppins flex justify-between items-center"
+      >
+        <h1 class="text-2xl font-bold">Fanta</h1>
+        <div class="navlinks flex justify-center gap-10 items-center">
+          <a href="">Home</a>
+          <a href="">About Us</a>
+          <a href="">Buy Now</a>
+        </div>
+        <button class="rounded-2xl px-3 py-2 bg-transparent border-2">
+          Know More
+        </button>
+      </nav>
+      <div
+        class="pg1 w-full h-screen relative bg-gradient-to-b from-orange-300 to-orange-600"
+      >
+        <h1
+          class="poiret text-[25vw] absolute top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%] bg-gradient-to-r from-slate-50 to-orange-300 bg-clip-text text-transparent"
+        >
+          FANTA
+        </h1>
+        <img
+          class="fanta-can h-120 absolute"
+          src="./images/fanta-can.png"
+          alt=""
+        />
+        <img
+          class="orange-cut h-80 absolute"
+          src="./images/orange-cut.png"
+          alt=""
+        />
+        <img class="orange h-100 absolute" src="./images/orange.png" alt="" />
+      </div>
+      <div
+        class="pg2 w-full h-screen bg-gradient-to-b from-orange-600 via-orange-600 to-[#d4d4aa] text-center flex items-center relative"
+      >
+        <h1 class="font-black text-[#d4d4aa] text-[8vw] absolute z-[50]">
+          We Offer More Then Anyone Can!
+        </h1>
+      </div>
+      <div class="pg3 w-full h-screen bg-[#d4d4aa] p-10">
+        <div class="w-full h-full flex justify-center items-center gap-20">
+          <div class="card w-150 h-5/6 rounded-4xl bg-blue-950 relative">
+            <img class="sprite-can z-10 absolute h-120 top-20 left-[50%] -translate-x-[50%]" src="./images/sprite-can.png" alt="">
+            <img class="lemon-cut absolute h-110 -top-20 left-[50%] -translate-x-[50%]" src="./images/lemon-cut.png" alt="">
+            <img class="lemon z-20 absolute h-60 top-99 left-[110%] -translate-x-[110%]" src="./images/lemon.png" alt="">
+          </div>
+          <div class="card w-150 h-5/6 rounded-4xl bg-blue-950"></div>
+          <div class="card w-150 h-5/6 rounded-4xl bg-blue-950"></div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="/script.js"></script>
+  </body>
+</html>
